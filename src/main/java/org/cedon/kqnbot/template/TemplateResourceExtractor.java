@@ -30,7 +30,7 @@ public class TemplateResourceExtractor {
      */
     private static final Map<String, Set<String>> staticResourcePaths = new HashMap<>() {
         {
-            put("static/svg/", new HashSet<>(List.of("QueryServer-Info.svg", "whitespace.svg")));
+            put("static/svg/", new HashSet<>(List.of("ServerInfo.svg", "whitespace.svg")));
         }
     };
 

@@ -92,7 +92,7 @@
     <rect class="cls-2" x="154" y="392" width="338" height="79" rx="20" ry="20"/>
     <text class="cls-10" transform="translate(259.83 444.75)"><tspan class="cls-13" x="0" y="0">Status</tspan></text>
     <rect class="cls-1" x="115" y="172.67" width="1237" height="112.33" rx="20" ry="20"/>
-    <text id="serverName" class="cls-11" transform="translate(166.48 249.69)"><tspan x="0" y="0">XXXXXXXX</tspan></text>
+    <text id="nickName" class="cls-11" transform="translate(166.48 249.69)"><tspan x="0" y="0">XXXXXXXX</tspan></text>
     <path class="cls-2" d="M1003,684h-114.95l-21.17,79h136.12c11.05,0,20-8.95,20-20v-39c0-11.05-8.95-20-20-20Z"/>
     <g class="cls-2">
       <path d="M1332,172.67h-75.77l-30.1,112.33h105.87c11.05,0,20-8.95,20-20v-72.33c0-11.05-8.95-20-20-20Z"/>
